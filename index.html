@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tugas 3 HTML Frameset</title>
+</head>
+<!-- Frameset Utama -->
+<frameset rows="15%,10%,*,10%" border="1">
+    <!-- Baris 1: Header -->
+    <frame src="header.html" name="header" noresize scrolling="no">
+
+    <!-- Baris 2: Menu Navigasi -->
+    <frame src="menu.html" name="menu" noresize scrolling="no">
+
+    <!-- Baris 3: Content (dibagi 3 kolom) -->
+    <frameset cols="20%,60%,20%" border="1">
+        <!-- Kiri -->
+        <frame src="left.html" name="left">
+        <!-- Main Content -->
+        <frame src="home.html" name="main">
+        <!-- Kanan -->
+        <frame src="right.html" name="right">
+    </frameset>
+
+    <!-- Baris 4: Footer -->
+    <frame src="footer.html" name="footer" noresize scrolling="no">
+</frameset>
+</html>
